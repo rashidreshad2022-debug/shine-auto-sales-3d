@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<title>Shine Auto Sales website preview</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pre-owned vehicles in Clarington, Ontario. 55 vehicles, financing for every situation, trade-ins welcome.">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="pvw">Design preview, not the live website</p>
+<header id="top">
+  <a class="logo" href="#hero" aria-label="Shine Auto Sales, back to top"><img src="img/logo.png" width="460" height="250" alt="Shine Auto Sales"></a>
+  <button id="burger" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><i>Menu</i></button>
+  <nav id="nav" aria-label="Main">
+    <a href="#inventory">Inventory</a><a href="#services">Services</a><a href="#makes">Makes</a><a href="#calculator">Loan calculator</a><a href="#finance">Finance</a><a href="#sell">Sell a car</a><a href="#about">About</a><a href="#visit">Contact</a>
+  </nav>
+  <a class="call" href="tel:+14166999444"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9.3 4l1.2 4-2 1.7a13 13 0 0 0 5.8 5.8l1.7-2 4 1.2.5 2.7a2 2 0 0 1-2 2.4A16.4 16.4 0 0 1 4.200 5.500a2 2 0 0 1 2.400-2z"/></svg><span>(416) 699-9444</span></a>
+</header>
+
+<main id="main">
+<section id="hero">
+  <div class="scene" data-poster="hero"><canvas id="c-hero" aria-hidden="true"></canvas></div>
+  <div class="grab" id="hero-grab" tabindex="0" role="img" aria-label="A black sedan in a red studio. Drag, or press the left and right arrow keys, to look around it."></div>
+  <div class="hero-ui">
+    <div class="hero-txt">
+      <h1>Your trusted automotive partner in Canada</h1>
+      <p>55 pre-owned vehicles from 15 makes, $6,999 to $36,999, on the lot in Clarington, Ontario.</p>
+      <div class="row"><a class="btn" href="#finance">Apply for finance</a><a class="btn line" href="#sell">Sell a car</a></div>
+    </div>
+    <form class="quick" id="quick" aria-label="Find a vehicle">
+      <label>Make<select id="q-make"></select></label>
+      <label>Body<select id="q-body"></select></label>
+      <label>Max price<select id="q-max"></select></label>
+      <button class="btn" type="submit" id="q-go">Show 55 vehicles</button>
+    </form>
+  </div>
+</section>
+
+<section id="inventory">
+  <div class="wrap head"><h2>Find your vehicle</h2><p id="count" aria-live="polite">55 vehicles</p></div>
+  <form class="wrap filters" id="filters" aria-label="Filter vehicles">
+    <label class="wide">Search<input type="search" id="f-q" placeholder="Civic, AWD, Limited"></label>
+    <label>Make<select id="f-make"></select></label>
+    <label>Body<select id="f-body"></select></label>
+    <label>Drive<select id="f-drive"></select></label>
+    <label>Transmission<select id="f-trans"></select></label>
+    <label>Max price<select id="f-max"></select></label>
+    <label>Max kilometres<select id="f-km"></select></label>
+    <label>Sort by<select id="f-sort"><option value="">Newest</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="km">Lowest kilometres</option><option value="year">Newest year</option></select></label>
+  </form>
+  <div class="show" id="show"><div class="scene"><canvas id="c-row" aria-hidden="true"></canvas></div>
+  <div class="flow" id="flow" tabindex="0" role="group" aria-label="Vehicles"></div></div>
+  <div class="wrap flow-nav">
+    <button type="button" class="round" id="prev" aria-label="Previous vehicle"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="track" aria-hidden="true"><i id="bar"></i></div>
+    <button type="button" class="round" id="next" aria-label="Next vehicle"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button type="button" class="btn line" id="grid" aria-pressed="false">Show all as a grid</button>
+    <button type="reset" form="filters" class="btn line" id="clear">Clear filters</button>
+  </div>
+</section>
+
+<section id="services">
+  <div class="stick"><div class="scene" data-poster="lot"><canvas id="c-lot" aria-hidden="true"></canvas></div></div>
+  <div class="steps wrap" id="steps">
+    <article><h2>What we do for you</h2><h3>Easy financing options</h3><p>Good credit, bad credit, or no credit: we have flexible auto financing solutions for every situation. Apply online in minutes.</p><a class="btn" href="#finance">Apply for finance</a></article>
+    <article><h3>Sell or trade in your car</h3><p>Looking to upgrade? We’ll buy your current car at a competitive value, even if you don’t buy from us.</p><a class="btn" href="#sell">Sell a car</a></article>
+    <article><h3>Wide range of brands</h3><p>A diverse selection of trusted vehicle brands, so you can choose the car that matches your lifestyle and needs.</p><a class="btn" href="#inventory">Browse inventory</a></article>
+    <article><h3>Service and maintenance</h3><p>Ask us what has been inspected on the car you like, and what certification for the road includes.</p><a class="btn" href="#visit">Ask a question</a></article>
+    <article><h3>Auto loan calculator</h3><p>Enter the price, rate, term and down payment to see your monthly payment before you visit.</p><a class="btn" href="#calculator">Calculate</a></article>
+    <article><h3>Test drive to delivery</h3><p>From the first test drive to final delivery, our team makes it seamless, stress-free, and enjoyable.</p><a class="btn" href="#visit">Book a visit</a></article>
+  </div>
+</section>
+
+<section id="makes">
+  <div class="wrap head"><h2>Shop by make</h2><p>Take a key to see what is on the lot.</p></div>
+  <div class="wrap board" id="board"></div>
+  <p class="wrap ask">Looking for a Ford, Hyundai, Infiniti, Jeep, Lexus or Tesla? <a href="#visit">Ask us</a>.</p>
+</section>
+
+<section id="calculator">
+  <div class="wrap calc">
+    <div class="calc-txt">
+      <h2>Auto loan calculator</h2>
+      <form id="calc">
+        <div class="sl"><label for="k-price">Vehicle price</label><output id="o-price"></output><input type="range" id="k-price" min="1000" max="60000" step="250" value="15000"></div>
+        <div class="sl"><label for="k-down">Down payment</label><output id="o-down"></output><input type="range" id="k-down" min="0" max="30000" step="250" value="0"></div>
+        <div class="sl"><label for="k-rate">Interest rate</label><output id="o-rate"></output><input type="range" id="k-rate" min="0" max="30" step="0.25" value="8"></div>
+        <div class="sl"><label for="k-term">Loan term</label><output id="o-term"></output><input type="range" id="k-term" min="12" max="96" step="6" value="60"></div>
+      </form>
+      <p class="small">The 8% rate is only an example. Your real rate depends on approval. Taxes and fees are not included.</p>
+    </div>
+    <div class="dash" id="dash"><div class="cluster" id="cluster">
+      <div class="lay hood"></div>
+      <svg class="lay face" id="face" viewBox="0 0 400 400" aria-hidden="true"></svg>
+      <svg class="lay needle" viewBox="0 0 400 400" aria-hidden="true"><g id="needle"><path d="M196 214 199.200 62h1.600L204 214z" fill="#e11f26"/></g><circle cx="200" cy="200" r="25" fill="#1b1d20"/><circle cx="200" cy="200" r="17" fill="#2b2e33"/></svg>
+      <div class="lay read"><small>Monthly payment</small><b id="pay" aria-live="polite">$304.15</b></div>
+      <div class="lay glass"></div>
+    </div>
+    <dl class="sum"><div><dt>Total interest</dt><dd id="t-int"></dd></div><div><dt>Total to pay</dt><dd id="t-all"></dd></div></dl></div>
+  </div>
+</section>
+
+<section id="finance">
+  <div class="wrap head"><h2>Apply for finance</h2><p>Good credit, bad credit, or no credit. Three short steps.</p></div>
+  <form class="wrap book" id="fin" data-form="Finance application" novalidate>
+    <ol class="tabs" id="tabs"></ol>
+    <div class="pages" id="pages"></div>
+  </form>
+</section>
+
+<section id="sell">
+  <div class="wrap sellgrid">
+    <div class="sellview">
+      <h2>Sell or trade in your car</h2>
+      <p>We’ll buy your current car at a competitive value, even if you don’t buy from us. Describe it and watch it take shape.</p>
+      <div class="scene" data-poster="sell"><canvas id="c-sell" aria-hidden="true"></canvas><div class="grab" id="sell-grab" tabindex="0" role="img" aria-label="A 3D vehicle with the body style and colour you choose. Drag, or press the arrow keys, to turn it."></div></div>
+      <div class="chips" id="s-body" role="group" aria-label="Body style"></div>
+      <div class="dots" id="s-colour" role="group" aria-label="Colour"></div>
+    </div>
+    <form id="sellform" data-form="Sell or trade-in request" novalidate></form>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="diorama" id="dio" role="img" aria-label="The Shine Auto Sales building in Clarington, with a red Dodge Charger in front and a wheel rolling past">
+      <div class="cam">
+        <img class="d0" src="img/building.jpg" width="1280" height="960" alt="" loading="lazy">
+        <img class="d1" src="img/engine.jpg" alt="" loading="lazy">
+        <img class="d2" src="img/cockpit.jpg" alt="" loading="lazy">
+        <img class="d3" src="img/08-1.webp" alt="" loading="lazy">
+        <div class="d4"><img id="wheel" src="img/wheel.webp" alt="" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="about-txt">
+      <h2>About Shine Auto Sales</h2>
+      <p>We are committed to helping you find the perfect pre-owned luxury or affordable vehicle that suits your style and needs.</p>
+      <p>Our knowledgeable team is here to guide you through every step of your purchase, with flexible financing tailored to your lifestyle, or an outright purchase at a competitive price.</p>
+      <ul><li>Transparent, no-surprise pricing</li><li>Financing for all credit types</li><li>Available CARFAX history</li><li>Friendly guidance from browse to drive-away</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="stage"><div class="scene" data-poster="road"><canvas id="c-road" aria-hidden="true"></canvas></div>
+    <div class="wrap way"><h2>Come see us</h2><address>3341 Hwy 35 N / Hwy 115 N,<br>Clarington, ON L1B 0R7</address><p id="today"></p>
+    <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3341+Highway+35+Clarington+ON+L1B+0R7" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn glassy" href="tel:+14166999444">(416) 699-9444</a></div></div>
+  </div>
+  <div class="wrap contact">
+    <div class="facts">
+      <h3>Hours</h3><dl><div><dt>Mon – Fri</dt><dd>10:00 AM – 7:00 PM</dd></div><div><dt>Sat</dt><dd>10:00 AM – 5:00 PM</dd></div><div><dt>Sun</dt><dd>Closed</dd></div></dl>
+      <h3>Reach us</h3><p><a href="tel:+14166999444">(416) 699-9444</a><br><a href="mailto:info@shineautosales.net">info@shineautosales.net</a><br><a href="https://www.instagram.com/shine_auto_sales/" target="_blank" rel="noopener">Instagram @shine_auto_sales</a></p>
+    </div>
+    <form id="msg" data-form="Website inquiry" novalidate></form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="plate" id="fplate"><img src="img/logo.png" width="460" height="250" alt="Shine Auto Sales" loading="lazy"></div>
+  <nav aria-label="Footer"><a href="#inventory">Inventory</a><a href="#makes">Makes</a><a href="#finance">Apply for finance</a><a href="#calculator">Loan calculator</a><a href="#sell">Sell a car</a><a href="#about">About</a><a href="#visit">Contact</a></nav>
+  <p>© 2026 Shine Auto Sales Ltd. Design preview. The black sedan at the top is an illustration; every other car photo shows a vehicle from the dealership’s own listings.</p></div></footer>
+
+<dialog id="car" aria-labelledby="car-name"><button type="button" class="round x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="car-body"></div></dialog>
+<dialog id="ready" aria-labelledby="ready-t"><button type="button" class="round x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="ready"><h2 id="ready-t">Your message is ready</h2><p>It has not been sent yet. Open it in your email app, or copy it and send it to <b>info@shineautosales.net</b>.</p><pre id="ready-text"></pre><div class="row"><a class="btn" id="ready-mail" href="#">Open in email</a><button class="btn line" type="button" id="ready-copy">Copy the text</button></div></div></dialog>
+
+<script src="cars.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
